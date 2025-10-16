@@ -3,7 +3,7 @@ version: 0.2
 phases:
   build:
     commands:
-      - aws deploy push --application-name XXX --s3-location s3://XXX/artifact.zip --source src
+      - aws deploy push --application-name kadai-kadai-kadai --s3-location s3://kadai-kadai-kadai/artifact.zip --source src
 artifacts:
   files:
     - '**/*'
